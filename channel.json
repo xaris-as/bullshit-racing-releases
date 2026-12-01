@@ -146,5 +146,43 @@
    "el": "Η έκδοση 5.0.0 έφερε μηχανές και κόλπα στις ράμπες.",
    "en": "5.0.0 brought bikes and ramp tricks."
   }
- ]
+ ],
+ "lob": {
+  "game": {
+   "version": "0.1.0",
+   "date": "2026-12-01",
+   "manifest": "lob/manifests/0.1.0.json",
+   "size": 14575648
+  },
+  "minLauncher": "1.2.0",
+  "history": [
+   {
+    "title": {
+     "el": "Πρώτη έκδοση",
+     "en": "First version"
+    },
+    "notes": {
+     "el": [
+      "League of Bullshit: 5v5 MOBA με όλη την ομάδα του Bullshit Racing, με τα πόδια, ο καθένας με το δικό του όπλο από το σκραπάδικο.",
+      "Χάρτης Bull Peak Junction: τρεις λωρίδες, ποτάμι, ζούγκλα με 12 camps, θάμνοι, η Μπετονιέρα και ο Χρυσός Ταύρος.",
+      "12 ήρωες, ο καθένας με παθητικό και 4 ικανότητες· 6 κόλπα (Άλμα πάρκουρ, Πρώτες βοήθειες, Γάντζος...) και αντικείμενα του δρόμου.",
+      "A για επίθεση στον κοντινότερο στον κέρσορα (kiting), σημάδι στον στόχο, βολές πύργων με ακτίνα στόχευσης.",
+      "Online με φίλους (δωμάτιο με κωδικό) ή με bots σε τρεις δυσκολίες. Fog of war, κώνοι-κατάσκοποι, ταξί για σπίτι.",
+      "Ελληνικά και αγγλικά, η Roula του B.S. Radio σχολιάζει τον αγώνα."
+     ],
+     "en": [
+      "League of Bullshit: a 5v5 MOBA with the whole Bullshit Racing crew on foot, each with a signature scrapyard weapon.",
+      "Bull Peak Junction: three lanes, a river, a jungle with 12 camps, bushes, the Concrete Mixer and the Golden Bull.",
+      "12 heroes with a passive and 4 abilities each; 6 tricks (Parkour Vault, First Aid, Grapple Hook...) and street-gear items.",
+      "A attacks the enemy nearest the cursor (kiting), a marker on your target, tower bolts with a targeting beam.",
+      "Online with friends (room code) or against bots on three difficulties. Fog of war, spy cones, a cab home.",
+      "Greek and English; Roula from B.S. Radio calls the match."
+     ]
+    },
+    "version": "0.1.0",
+    "date": "2026-12-01"
+   }
+  ],
+  "news": []
+ }
 }
