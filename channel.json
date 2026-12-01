@@ -149,13 +149,35 @@
  ],
  "lob": {
   "game": {
-   "version": "0.2.1",
+   "version": "0.3.0",
    "date": "2026-12-01",
-   "manifest": "lob/manifests/0.2.1.json",
-   "size": 14794328
+   "manifest": "lob/manifests/0.3.0.json",
+   "size": 17111973
   },
   "minLauncher": "1.2.0",
   "history": [
+   {
+    "title": {
+     "el": "Ο Xaris μπαίνει στη μάχη",
+     "en": "Xaris joins the fight"
+    },
+    "notes": {
+     "el": [
+      "Νέος ήρωας: ο Xaris «Full Ahead», ο μόνος άνθρωπος στο βουνό. Μαχητής, ναυπηγός, με μια άγκυρα και την αλυσίδα της.",
+      "Ευστάθεια (παθητική): πάντα ανορθώνεται, με ασπίδα όταν λήξει μια ζάλη ή εκτίναξη πάνω του.",
+      "Φόντο! (Q): πετάει την άγκυρα και τραβιέται με την αλυσίδα πάνω στον στόχο. Βαρούλκο (W): γυρίζει την άγκυρα γύρω του και γιατρεύεται από κάθε ήρωα που πετυχαίνει. Κύμα πλώρης (E): ορμάει και σπρώχνει τους εχθρούς, όποιος χτυπήσει σε τοίχο ζαλίζεται.",
+      "Καθέλκυση (R): σπάει ένα μπουκάλι στην πλώρη και ένα πλοίο κατεβαίνει με την πρύμνη, παρασύροντας ό,τι βρει ως το κύμα στο τέλος."
+     ],
+     "en": [
+      "New hero: Xaris \"Full Ahead\", the only human on the mountain. A fighter and naval architect with a ship's anchor and its chain.",
+      "Righting Moment (passive): he always rights himself, with a shield when a stun or knock-up on him ends.",
+      "Let Go Anchor (Q): throws the anchor and hauls himself in along the chain. Windlass (W): whirls the anchor round him and heals for every hero hit. Bow Wave (E): surges forward shoving enemies, and anyone slammed into a wall is stunned.",
+      "Launch Day (R): breaks a bottle on the bow and a ship goes down the ways stern first, sweeping everything it meets down to the wave at the end."
+     ]
+    },
+    "version": "0.3.0",
+    "date": "2026-12-01"
+   },
    {
     "title": {
      "el": "Διορθώσεις ζούγκλας",
