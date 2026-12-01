@@ -149,13 +149,39 @@
  ],
  "lob": {
   "game": {
-   "version": "0.1.0",
+   "version": "0.2.0",
    "date": "2026-12-01",
-   "manifest": "lob/manifests/0.1.0.json",
-   "size": 14575648
+   "manifest": "lob/manifests/0.2.0.json",
+   "size": 14792162
   },
   "minLauncher": "1.2.0",
   "history": [
+   {
+    "title": {
+     "el": "Η Μάντρα: νέα ζούγκλα",
+     "en": "The Yard: a new jungle"
+    },
+    "notes": {
+     "el": [
+      "Όποιος έχει τον Γάντζο είναι το Αφεντικό της Μάντρας (C): μαζεύει παλιοσίδερα από τα camps και μαγκιά από τα kills και προσλαμβάνει συμμορίες από τα τέρατα της ζούγκλας.",
+      "Οι συμμορίες πολεμάνε μόνες τους: τις στέλνεις σε λωρίδα, στην αντίπαλη ζούγκλα, μαζί σου ή σε σημείο του χάρτη. Μέχρι 4 μαζί.",
+      "Τα camps που καθαρίζεις γίνονται δικά σου (σημαία): σου δίνουν παλιοσίδερα και ο αντίπαλος μπορεί να τα κλέψει.",
+      "Βαθμίδες Σκραπάδικο → Συνεργείο → Εργοστάσιο. Στο Συνεργείο διαλέγεις χορηγό (VOLTMOTH, TORQ-O, NO BRAKES CLUB): νέος γάντζος, δύναμη στο T, ειδική συμμορία.",
+      "Κάθε camp έχει κόλπο (κουτάκια, αναποδογύρισμα, στοίβα από κώνους, ραντάρ...), βανάκι παγωτών στο ποτάμι, κρουνοί, κάμερες και καντίνες στη ζούγκλα.",
+      "Ο Χρυσός Ταύρος και η Μπετονιέρα γίνονται τιτάνες για όποιον τους πάρει και ορμάνε σε λωρίδα."
+     ],
+     "en": [
+      "Whoever carries the Grapple Hook is the Boss of the Yard (C): Scrap from the camps, Cred from takedowns, squads hired from the jungle creatures.",
+      "Squads fight on their own: send them to a lane, the enemy jungle, along with you or to a map point. Up to 4 at once.",
+      "Camps you clear become yours (a flag): they pay Scrap, and the enemy can steal them.",
+      "Tiers Scrap Pile → Workshop → Factory. At the Workshop pick a sponsor (VOLTMOTH, TORQ-O, NO BRAKES CLUB): a new hook, a power on T, an elite squad.",
+      "Every camp has a trick (soda cans, flipping, a cone tower, a radar scan...), an ice-cream van on the river, hydrants, cameras and kantinas in the jungle.",
+      "The Golden Bull and the Concrete Mixer turn into titans for whoever takes them and charge down a lane."
+     ]
+    },
+    "version": "0.2.0",
+    "date": "2026-12-01"
+   },
    {
     "title": {
      "el": "Πρώτη έκδοση",
