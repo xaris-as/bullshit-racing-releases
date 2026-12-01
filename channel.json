@@ -149,13 +149,33 @@
  ],
  "lob": {
   "game": {
-   "version": "0.2.0",
+   "version": "0.2.1",
    "date": "2026-12-01",
-   "manifest": "lob/manifests/0.2.0.json",
-   "size": 14792162
+   "manifest": "lob/manifests/0.2.1.json",
+   "size": 14794328
   },
   "minLauncher": "1.2.0",
   "history": [
+   {
+    "title": {
+     "el": "Διορθώσεις ζούγκλας",
+     "en": "Jungle fixes"
+    },
+    "notes": {
+     "el": [
+      "Τα τέρατα των camps δεν κολλάνε πια στους τοίχους: κυνηγούν και γυρνάνε σπίτι γύρω από τα εμπόδια, και όποιο δεν τα καταφέρει επιστρέφει στη θέση του.",
+      "Τα σημάδια επίθεσης των τεράτων και των τιτάνων στο πάτωμα (γραμμές, κώνοι) σβήνουν πλέον μόλις τελειώσει η επίθεση.",
+      "Οι ζώνες ικανοτήτων που λήγουν μέσα στο fog of war δεν μένουν πια ζωγραφισμένες στο έδαφος."
+     ],
+     "en": [
+      "Camp monsters no longer get stuck on walls: they chase and walk home around obstacles, and one that cannot make it is put back on its spot.",
+      "Monster and titan attack warnings on the ground (lines, cones) now disappear as soon as the attack is over.",
+      "Ability zones that end inside the fog of war no longer stay painted on the ground."
+     ]
+    },
+    "version": "0.2.1",
+    "date": "2026-12-01"
+   },
    {
     "title": {
      "el": "Η Μάντρα: νέα ζούγκλα",
