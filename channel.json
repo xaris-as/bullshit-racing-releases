@@ -2,6 +2,34 @@
  "schema": 1,
  "history": [
   {
+   "date": "2026-12-01",
+   "title": {
+    "el": "Νέος οδηγός: ο Χάρης, νέες φωνές και καθαρότερα φώτα",
+    "en": "New driver Xaris, new voices and cleaner lights"
+   },
+   "notes": {
+    "el": [
+     "Νέος οδηγός στην παρέα: ο Χάρης «Full Ahead», ο μόνος άνθρωπος στο βουνό, φοιτητής ναυπηγός με καρτ σε μπλε και άσπρο, σαν πλοίο.",
+     "Ικανότητα Ρυμούλκηση: πετάει την άγκυρα στο καρτ μπροστά του και μαζεύει την αλυσίδα. Αν το φτάσει, το προσπερνάει σαν σφεντόνα, και το ρυμουλκούμενο καρτ πάει πιο αργά.",
+     "Στις SPECIAL πίστες τρέχουν πάντα όλοι οι Horns και ο Max.",
+     "Οι χαρακτήρες μιλάνε πλέον με συνθετική «μουρμούρα» φτιαγμένη από τα γράμματα της κάθε ατάκας, με το στόμα συγχρονισμένο, αντί για τις ηχογραφημένες φωνές.",
+     "Λιγότερη τύφλωση από τα φώτα: η λάμψη του ήλιου στη βαφή και οι προβολείς μέσα στο γκρουπ δεν ασπρίζουν πια την οθόνη, οι προβολείς δυναμώνουν όσο σκοτεινιάζει και το bloom είναι πιο ήπιο.",
+     "Έφυγαν οι φωτεινοί κύκλοι που εμφανίζονταν μπροστά στους οδηγούς στο σούρουπο.",
+     "Νέα εφέ νερού: σταγόνες στην πλώρη, νερό που πετάγεται πίσω από το σκάφος και πιτσιλιές όταν προσγειώνεσαι στο νερό."
+    ],
+    "en": [
+     "New driver in the crew: Xaris \"Full Ahead\", the only human on the mountain, a naval architecture student with a navy and white kart, like a ship.",
+     "Ability Anchor Tow: throws the anchor at the kart ahead and reels in the chain. Catch it and he slingshots past, while the towed kart drags slower.",
+     "The SPECIAL tracks always field the whole of the Horns and Max.",
+     "Characters now speak in a synthesized murmur built from the letters of each line, with the mouth in sync, instead of the recorded voices.",
+     "Less glare: the sun glinting on the paint and the headlights inside the pack no longer white out the screen, headlights grow stronger as it gets darker and the bloom is gentler.",
+     "Gone: the bright circles that showed up in front of the drivers at dusk.",
+     "New water effects: bow spray, water thrown up behind the boat, and splashes when you land on water."
+    ]
+   },
+   "version": "6.2.0"
+  },
+  {
    "date": "2026-11-26",
    "title": {
     "el": "6.1: SPECIAL πίστες, 12 οδηγοί, Bull-Shit και borderless fullscreen",
@@ -131,10 +159,10 @@
   }
  ],
  "game": {
-  "version": "6.1.0",
-  "date": "2026-11-26",
-  "manifest": "game/manifests/6.1.0.json",
-  "size": 21609176
+  "version": "6.2.0",
+  "date": "2026-12-01",
+  "manifest": "game/manifests/6.2.0.json",
+  "size": 16858149
  },
  "minLauncher": "1.0.0",
  "news": [
