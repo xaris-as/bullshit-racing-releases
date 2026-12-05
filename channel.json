@@ -177,13 +177,39 @@
  ],
  "lob": {
   "game": {
-   "version": "0.3.0",
-   "date": "2026-12-01",
-   "manifest": "lob/manifests/0.3.0.json",
-   "size": 17111973
+   "version": "0.4.0",
+   "date": "2026-12-05",
+   "manifest": "lob/manifests/0.4.0.json",
+   "size": 17184019
   },
   "minLauncher": "1.2.0",
   "history": [
+   {
+    "title": {
+     "el": "ΧΑΜΟΣ στο Στενό",
+     "en": "RUCKUS in the Alley"
+    },
+    "notes": {
+     "el": [
+      "Νέο παιχνίδι: ΧΑΜΟΣ. Ένας δρόμος, το Στενό, από βάση σε βάση, με ένα πέρασμα από το ποτάμι στη μέση. Από 1v1 έως 5v5, με bots ή online.",
+      "Τυχαίοι ήρωες: δύο ζαριές ο καθένας, όποιος ήρωας πετιέται πάει στον πάγκο και τον παίρνει όποιος θέλει.",
+      "Ξεκινάς στο επίπεδο 3 με 1400 χρυσό, χρυσός και εμπειρία τρέχουν μόνα τους. Δεν έχει ταξί για σπίτι: το Pit σε γιατρεύει μόνο μέχρι να βγεις, το μαγαζί δουλεύει όταν γυρίσεις ή όσο είσαι εκτός.",
+      "Σουβλάκια ζωής στις άκρες του δρόμου, ξαναβγαίνουν κάθε 40 δ.",
+      "Πατέντες: στα επίπεδα 3, 7, 11 και 15 διαλέγεις μία από τρεις κάρτες (Σκουριά, Χρώμιο, Νέον), με ένα ζάρι ανά κάρτα. 42 πατέντες, από +Επίθεση μέχρι Ανάσταση και Γκαζάκι. Τις διαλέγεις στη βάση ή όσο είσαι εκτός (C).",
+      "Νέο κόλπο μόνο για τον ΧΑΜΟ: η Παντόφλα. Την πετάς, σημαδεύει όποιον βρει, ξαναπάτα και πηδάς πάνω του."
+     ],
+     "en": [
+      "New game mode: RUCKUS. One lane, the Alley, base to base, with a river ford in the middle. 1v1 up to 5v5, against bots or online.",
+      "Random heroes: two rerolls each; every rerolled hero goes to the bench where anyone can grab it.",
+      "Start at level 3 with 1400 gold, gold and XP trickle in. No Cab Home: the Pit heals you only until you walk out, the shop works when you walk back or while you are down.",
+      "Health souvlaki on the lane edges, back every 40 s.",
+      "Gizmos: at levels 3, 7, 11 and 15 pick one of three cards (Rust, Chrome, Neon), each card rerollable once. 42 Gizmos, from +attack to Rise Again and Gas Canister. Picked in your base or while down (C).",
+      "A RUCKUS-only trick: the Slipper. Throw it, it marks whoever it hits, press again to jump on them."
+     ]
+    },
+    "version": "0.4.0",
+    "date": "2026-12-05"
+   },
    {
     "title": {
      "el": "Ο Xaris μπαίνει στη μάχη",
