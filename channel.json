@@ -177,13 +177,39 @@
  ],
  "lob": {
   "game": {
-   "version": "0.4.0",
+   "version": "0.5.0",
    "date": "2026-12-05",
-   "manifest": "lob/manifests/0.4.0.json",
-   "size": 17184019
+   "manifest": "lob/manifests/0.5.0.json",
+   "size": 17253207
   },
   "minLauncher": "1.2.0",
   "history": [
+   {
+    "title": {
+     "el": "Περισσότερος ΧΑΜΟΣ και επιλογή ηρώων",
+     "en": "More RUCKUS and a hero select"
+    },
+    "notes": {
+     "el": [
+      "Νέα οθόνη επιλογής ηρώων σε κάθε παιχνίδι, με bots και online: όλοι διαλέγουν μαζί με ρολόι, κλειδώνεις τον ήρωά σου και όποιος κλειδώσει πρώτος τον παίρνει. Η ομάδα σου βλέπει τι κοιτάς, ο αντίπαλος μόνο ό,τι κλειδώσει.",
+      "Τα bots διαλέγουν κι αυτά στην οθόνη, για τους δρόμους που λείπουν από την ομάδα τους, και βιάζονται όταν κλειδώσεις.",
+      "Στον ΧΑΜΟ: τυχαίος ήρωας, δύο ζαριές και πάγκος της ομάδας σου μέσα στην επιλογή. Ο αντίπαλος δεν βλέπει τον πάγκο σου.",
+      "Τα κόλπα διαλέγονται στην επιλογή και αλλάζουν μέχρι να ξεκινήσει ο αγώνας.",
+      "Γεγονότα ΧΑΜΟΥ κάθε λίγο στο Στενό: Πυροτεχνήματα, Σεισμός, Γίγαντες, Μινιατούρες, Απεργία, Κόπηκε το ρεύμα, Βροχή από σουβλάκια, Καυτή πατάτα και Όλα στο R.",
+      "9 νέες Πατέντες (51 συνολικά), ανάμεσά τους Μπουμπουνητό, Βεγγαλικά, Κολοσσός, Μπουλντόζα, Ηφαίστειο, Σβούρα, Μαγνήτης, Πυρπολικό και Λαχείο. Προσφορές στα επίπεδα 3, 5, 8, 11, 14 και 17."
+     ],
+     "en": [
+      "A new hero select before every match, vs bots and online: everybody picks at once on a clock, you lock your hero in and the first lock wins it. Your team sees what you hover, the enemy only what you lock.",
+      "Bots pick on the screen too, for the lanes their team is missing, and hurry once you have locked.",
+      "In RUCKUS: a random hero, two rerolls and your team's bench inside the select. The enemy never sees your bench.",
+      "Tricks are picked in the select and stay open until the match starts.",
+      "RUCKUS events every so often in the Alley: Fireworks, Earthquake, Giants, Tiny, Strike, Blackout, Souvlaki Rain, Hot Potato and All In on R.",
+      "9 new Gizmos (51 in all), among them Thunderclap, Bottle Rockets, Colossus, Bulldozer, Volcano, Spin to Win, Magnet, Fire Ship and Lottery Ticket. Offers at levels 3, 5, 8, 11, 14 and 17."
+     ]
+    },
+    "version": "0.5.0",
+    "date": "2026-12-05"
+   },
    {
     "title": {
      "el": "ΧΑΜΟΣ στο Στενό",
